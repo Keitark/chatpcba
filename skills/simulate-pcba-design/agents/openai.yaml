@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCBA Simulation"
+  short_description: "Pre-layout SPICE and post-layout interconnect QA"
+  default_prompt: "Use $simulate-pcba-design to verify this design before and after PCB layout."

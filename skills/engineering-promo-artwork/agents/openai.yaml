@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Promo Artwork"
+  short_description: "Turn real engineering evidence into clear promo media"
+  default_prompt: "Use $engineering-promo-artwork to create a visually audited promotional dashboard or movie from real project artifacts."

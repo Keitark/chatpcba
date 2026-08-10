@@ -1,0 +1,41 @@
+{
+  "name": "chatpcba",
+  "version": "0.1.3",
+  "description": "Evidence-gated PCBA engineering from product intent through a reviewed manufacturing order.",
+  "author": {
+    "name": "keitark",
+    "url": "https://github.com/Keitark"
+  },
+  "homepage": "https://github.com/Keitark/chatpcba#readme",
+  "repository": "https://github.com/Keitark/chatpcba",
+  "license": "MIT",
+  "keywords": [
+    "pcba",
+    "pcb",
+    "kicad",
+    "electronics",
+    "manufacturing",
+    "jlcpcb",
+    "lcsc",
+    "evidence-gated"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ChatPCBA",
+    "shortDescription": "Evidence-gated PCB and PCBA engineering workflows",
+    "longDescription": "Plan, review, source, simulate, lay out, release, and order PCB assemblies with explicit evidence and human approval gates.",
+    "developerName": "keitark",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "brandColor": "#0F766E",
+    "defaultPrompt": [
+      "Plan an evidence-gated PCBA project from this brief.",
+      "Review this KiCad design without changing the released board.",
+      "Check this BOM for LCSC availability and lower assembled cost."
+    ]
+  }
+}

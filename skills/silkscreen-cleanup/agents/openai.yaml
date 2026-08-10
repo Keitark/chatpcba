@@ -1,0 +1,4 @@
+interface:
+  display_name: "Silkscreen Cleanup"
+  short_description: "Detect and repair PCB silkscreen collisions"
+  default_prompt: "Use $silkscreen-cleanup to audit and correct overlapping PCB silkscreen, then render both sides for visual approval."
