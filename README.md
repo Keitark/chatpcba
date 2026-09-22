@@ -13,6 +13,29 @@ ChatPCBA is deliberately conservative around hardware. A successful upload,
 clean ERC/DRC result, or lower quote is evidence, not permission to silently
 change a design, approve placement, submit an order, or pay.
 
+## AI Expo: skills into a repeatable workflow
+
+**AIと実機を作る。その経験を、次の設計で使えるスキルにする。**
+Build real hardware with AI—and reuse what the engineering process teaches us.
+
+Start with the physical
+[ROM Vomitter Wi-Fi Famicom cartridge](https://github.com/Keitark/fc-rom-vomitter),
+explore the reusable [PCBA Design Skills](https://github.com/Keitark/pcba-design-skills),
+and use this agent plugin to bring eleven engineering skills to Codex.
+ROM Vomitter helped develop the skills; it was not originally produced by the
+complete present-day ChatPCBA dashboard.
+
+このリポジトリはCodex用エージェントプラグインです。展示で使用する対話・工程・成果物の
+ダッシュボードは別のローカルアプリケーションであり、このプラグインを入れるだけで
+同じWeb画面や公開サービスが起動するわけではありません。
+
+The exhibition workflow is interview → requirements and applicable checks
+→ circuit and sourcing → readable schematic → applicable simulation
+→ placement/routing → fabrication package → JLCPCB review. Feedback can return
+a design to an earlier stage; connectivity, manufacturing evidence and human
+approval still matter. Experiment logs support evaluated, reviewable lessons;
+they are not a claim that every attempted change successfully improves a rule.
+
 ## What is included
 
 | Skill | Purpose |
